@@ -1,0 +1,1 @@
+Este é um projeto web desenvolvido durante uma disciplina anterior, utilizando HTML, JavaScript e Vite.
